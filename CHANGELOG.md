@@ -2,6 +2,21 @@
 
 *Every public build, newest first. "New game required" means saves from the previous build will not work: start a new game after updating. Back to the [README](README.md), the [feature list](FEATURES.md) or the [testing guide](TESTING.md).*
 
+## Version 12.2.2 - trades behind the names
+
+**No new game needed.** Saves from version 12.0 and later keep working.
+
+- **New:** every townsperson's trade stands in brackets behind the name, as in "Nedan Beloyar (Guildmaster)".
+
+## Version 12.2.1 - fixes from players' reports
+
+**No new game needed.** Saves from version 12.0 and later keep working.
+
+- **Fixed:** the Emperor's Hunting Bow is a bow.
+- **Fixed:** no more script errors after a story's last fight, or when a lord courts a lady.
+- **Fixed:** the Black Horde's riders know the Khan's Rider.
+- **Changed:** Rolf can be asked to stay with your company at the end of his story.
+
 ## Version 12.2 - the Emperor and the Outlaw King
 
 **No new game needed.** Saves from version 12.0 and later keep working.
