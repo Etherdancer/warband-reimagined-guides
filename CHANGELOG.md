@@ -2,6 +2,16 @@
 
 *Every public build, newest first. "New game required" means saves from the previous build will not work: start a new game after updating. Back to the [README](README.md), the [feature list](FEATURES.md) or the [testing guide](TESTING.md).*
 
+## Version 12.2 - the Emperor and the Outlaw King
+
+**No new game needed.** Saves from version 12.0 and later keep working.
+
+- **New:** with the Emperor's Regalia you can rule as Emperor: kings acknowledge or deny your crown, and your court gains the Imperial Throne.
+- **New:** the Outlaw King is in the quest log, and the Guild, the Grey Road and the villages can help against him.
+- **New:** speak with a town's guildmaster from the quarters page. The Legion sends recruits every month. A help page explains the weekly budget.
+- **Fixed:** the camp and reports pages no longer reopen without end when the town view is on, bounties no longer name a patrol, and The Forged Warrant's riders can be fought.
+- **Changed:** a search in a story scene tells you which way to look, and work sites sell their goods every three days. Small text fixes.
+
 ## Version 12.1.3 - playtest fixes
 
 **No new game needed.** Saves from version 12.0 and later keep working.
