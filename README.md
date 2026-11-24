@@ -1,6 +1,6 @@
 # Warband Reimagined - guides
 
-Guides for the Steam Workshop mod **Warband Reimagined** by Etherdancer. Current version: **12.1.3**.
+Guides for the Steam Workshop mod **Warband Reimagined** by Etherdancer. Current version: **12.2**.
 
 [![Watch the Warband Reimagined trailer](https://img.youtube.com/vi/nZI7aIhtGaM/hqdefault.jpg)](https://youtu.be/nZI7aIhtGaM)
 

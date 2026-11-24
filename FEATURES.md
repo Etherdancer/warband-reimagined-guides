@@ -19,7 +19,7 @@ Version 12 is a big update, and some things will not work as they should at firs
 
 ## 1. Stories and quests
 
-The heart of the mod: **377 stories**, every one on the same story engine, so they all behave the same way.
+The heart of the mod: **378 stories**, every one on the same story engine, so they all behave the same way.
 
 - **Choices with reasons.** An option you cannot take yet is shown greyed, with the reason in brackets (a skill, a rank, an item, a friend, a trait).
 - **An open path at every step.** There is always a way forward that needs no special skill and no gold, though it may cost you something else.
@@ -44,7 +44,8 @@ The heart of the mod: **377 stories**, every one on the same story engine, so th
 Long, branching stories with their own rewards.
 
 - **Blood and Ashes:** who paid Vargan the Red to burn Old Ruvar? Follow the trail, then decide his fate.
-- **The Emperor's Regalia:** six chapters, six lost regalia, and a last chase. Proclaim an empire, crown a king, destroy them, or sell them.
+- **The Emperor's Regalia:** six chapters, six lost regalia, and a last chase. Proclaim an empire, crown a king, destroy them, or sell them. To proclaim the Empire you must rule a realm of your own that holds three towns; to crown a king you must be sworn to one.
+- **The Emperor:** once you proclaim the Empire, every king acknowledges your crown or denies it, and a king who denies it may take the field against you. Your court gains the Imperial Throne: summon a king to do homage and pay tribute without a war, proclaim the Emperor's Peace among the kings who acknowledge you, call the levies of your tributary kings, or lay the regalia down again (break them or sell them). The Eagle Banner lifts your host's morale, and people greet you as "Your Imperial Majesty".
 - **The Black Khergit Horde:** a war in four acts. Break the warbands, raise the kings, hold the markets, or ride with the Khan.
 - **The Pale Fever:** an investigation across the plague towns, a Church decree, a quarantine, a trial and a burning.
 - **Salt and the Sword:** a dead reeve, a hidden ledger, a miners' march.
