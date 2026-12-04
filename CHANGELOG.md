@@ -2,6 +2,22 @@
 
 *Every public build, newest first. "New game required" means saves from the previous build will not work: start a new game after updating. Back to the [README](README.md), the [feature list](FEATURES.md) or the [testing guide](TESTING.md).*
 
+## Version 12.2.4 - the taverns' main rooms
+
+**No new game needed.** Saves from version 12.0 and later keep working.
+
+- **Fixed:** people in taverns stand in the main room, not behind the counter, on the stairs or up in the gallery.
+
+## Version 12.2.3 - fixes from players' reports
+
+**No new game needed.** Saves from version 12.0 and later keep working.
+
+- **Fixed:** the page after a duel with a rival, and the soldier's page, can be left again.
+- **Fixed:** no more copy of yourself at a feast, no false "left the party" lines, and shut gates stay shut.
+- **Fixed:** a ruler's start gives you the town's villages, and the minister can give a fief that has no lord.
+- **Changed:** you can turn on a band that counts you a friend. Stories say whom to persuade, and hunts say where the band is.
+- **Changed:** the succession war is fought over the old king's heir. The soldier's pay shows in the weekly budget.
+
 ## Version 12.2.2 - trades behind the names
 
 **No new game needed.** Saves from version 12.0 and later keep working.
