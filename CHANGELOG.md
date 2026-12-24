@@ -2,6 +2,17 @@
 
 *Every public build, newest first. "New game required" means saves from the previous build will not work: start a new game after updating. Back to the [README](README.md), the [feature list](FEATURES.md) or the [testing guide](TESTING.md).*
 
+## Version 12.2.5 - fixes from players' reports
+
+**No new game needed.** Saves from version 12.0 and later keep working.
+
+- **Fixed:** every party on the roads can be attacked, and spoken to again after a first dealing. Riders who come to retake a crossing can be met and fought.
+- **Fixed:** the Cellar Ring and the Low Town brawl are real fights. A chase tells you which way the runner went, and the right person runs.
+- **Fixed:** the loot window after battles, taking things out of the supply wagon, and a moneylender's loan for wages.
+- **Fixed:** a claimant's oath is no longer blocked by the succession war. A lord in a hall can take you into his host.
+- **Changed:** milestones say what they give. Deer, boar and wolves are hunted from a page of their own. Tavern talk lists every story waiting to be found, and a village's elder can be spoken to from Village life.
+- Small text fixes.
+
 ## Version 12.2.4 - the taverns' main rooms
 
 **No new game needed.** Saves from version 12.0 and later keep working.
