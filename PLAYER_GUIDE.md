@@ -140,7 +140,7 @@ These are the long, branching stories with their own rewards. Most begin with on
 | The Lost Legion | The Master of the Scriptorium | Veluca, Guild Row | Renown 200 |
 | The Bells of Saint Ymra | The Bishop | Suno, Temple Quarter | Piety 10, day 30 |
 | The Barefoot Prophet | By itself | Uxkhal | Day 60 |
-| The Pale Fever | A physician's letter | Halmar | The fever can break out any time after day 120 |
+| The Pale Fever | A physician's letter | Halmar | The fever can break out any time after day 120 (sooner with the option for early great events) |
 | The Black Khergit Horde | A rider from the east | The Steppe Post | The day you chose for the Horde (day 200 by default) |
 
 The Regalia has six chapters, one for each lost piece: the Tomb of the Last Emperor (the hills above Uxkhal), the Sage's Tower (above Suno), the Old Imperial Treasury (Veluca), the Drowned Fort (the lake near Rivacheg), the Camp of the Black Seekers and the Sanctuary of the Lantern.
@@ -230,11 +230,11 @@ Kings also ask you to break a named host on the roads once your renown reaches 3
 
 ### Family
 
-Marry, and family stories begin to arrive by themselves. You may take in a ward for 1000 denars at renown 100. Heirs come of age after 150 days and can be tutored up to five times. If you fall with permadeath on, or choose to pass the mantle, your heir takes your name and keeps your fiefs, companions, army, items and records.
+Marry, and family stories begin to arrive by themselves. You may take in a ward for 1000 denars at renown 100. If you took Wren in at the end of A Ward's Origin, you can name her your heir at no cost. Heirs come of age after 150 days and can be tutored up to five times. If you fall with permadeath on, or choose to pass the mantle, your heir takes your name and keeps your fiefs, companions, army, items and records.
 
 ## 8. When the age turns
 
-From the day you chose (day 230 unless you changed it), great crises reshape Calradia one at a time. About ten days before each, signs appear in your log and on your character sheet. In any town, open **News, notices and events > The troubles of the age**.
+From the day you chose (day 230 unless you changed it, or about day 100 with the option "Great events come early"), great crises reshape Calradia one at a time. About ten days before each, signs appear in your log and on your character sheet. In any town, open **News, notices and events > The troubles of the age**.
 
 | Crisis | What it asks of you | Its story begins |
 |---|---|---|
@@ -291,6 +291,7 @@ Good to know:
 
 - **F4 is the order card.** It shows every page and what each of your groups is doing right now. Press F4 whenever you are lost.
 - A page closes with F4 or Escape, or by itself after fifteen seconds. To change to another page, close this one first.
+- The keys can be changed: Options > World events and threats > Battle rules > The keys of the order pages. Click a page's button, then press the key you want; the order card then shows your keys.
 - F1, F2 and F3 are still the old orders. Right after you press one of them, the next F-key belongs to the old order menu.
 - Formations, tactics and plans are for **field battles**. In a siege only your powers (F10) work.
 

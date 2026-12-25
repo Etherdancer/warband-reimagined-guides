@@ -106,6 +106,7 @@ New in version 11: a living map for players who want to ride and make their own 
 
 - **Purses** from every band you break, and **town bounties** for the hostile ones.
 - **Captains' prizes:** 25 named arms and armour taken from the captains of the road.
+- **Named arms and prizes:** Records lists every named item and prize: green when won, grey when still to win, red when its story ended another way.
 - **A master smith's masterwork forge:** tokens from broken bands buy twelve masterwork pieces.
 - **A larger company:** every ten parties broken adds a man to your company's limit, up to twenty.
 - **Ransom** for captains at the ransom broker, the remnants of a broken host to take into your company, and a weekly stipend once a hundred parties are broken.
@@ -161,7 +162,7 @@ Character creation runs in one flow: father, youth, adulthood, why you left, wha
 - Social class and prestige; a status ladder from Nobody to Sovereign.
 - **Twenty traits** that grow from what you actually do, each grade giving a skill point.
 - **One-screen character sheet** (Reports > View character report): every standing value, what it does for you now, what the next step brings, with the law, organisations, house, holdings, the road, friends, enemies, age, traits, and your stories.
-- **157 milestones** with real rewards, **42 Legacies** (the great conclusions of a career) with epilogues, a **Chronicle of Deeds** (milestones, Legacies, every story you have ended and how, the people you have met) and a statistics screen with achievements.
+- **157 milestones** with real rewards, **42 Legacies** (the great conclusions of a career) with epilogues, a **Chronicle of Deeds** (milestones, Legacies, every story you have ended and how, the people you have met, and those you have not with where to look for them) and a statistics screen with achievements.
 - Optional permadeath, with your heir carrying on.
 
 ## 10. People and places
@@ -175,7 +176,7 @@ Character creation runs in one flow: father, youth, adulthood, why you left, wha
 ## 11. A living world
 
 - **Seasons:** spring sowing, summer campaigns, autumn harvest, winter cold. Each season has a great event in a fixed host city: the Great Tournament (Praven), the Great Fair (Shariz), the Harvest Festival (Jelkala) and the Midwinter Feast (Reyvadin).
-- **Four world crises**, one at a time: the Long Winter, the Succession War, the Comet Year and the Iron Tide, each foretold ten days ahead. The Black Khergit Horde is a threat of the same size with a day of its own. The crises and the Horde can each be switched off.
+- **Four world crises**, one at a time: the Long Winter, the Succession War, the Comet Year and the Iron Tide, each foretold ten days ahead. The Black Khergit Horde is a threat of the same size with a day of its own. The crises and the Horde can each be switched off, or set to come early, about day 100.
 - **Plague, famine, omens, weather** in battles, storms at sea.
 - **Lords are mortal;** heirs inherit. Fallen kingdoms can rise again.
 - The rival who hunts you, bounty hunters if you are notorious, and moving fugitives who hunt you back if they escape.
@@ -204,10 +205,11 @@ Character creation runs in one flow: father, youth, adulthood, why you left, wha
 
 ## 14. Money, land and power
 
-- Workshops, caravans, smith commissions, cattle, hunting, a bank, townhouses, rooms, shops and warehouses, a trade ledger, labour for hire, and a weekly budget by category.
+- Workshops, caravans, smith commissions (with a dearer shelf of each realm's best gear), cattle, hunting, a bank, townhouses, rooms, shops and warehouses, a trade ledger, labour for hire, and a weekly budget by category.
+- **Master smiths improve every worn piece** as far as its make allows: lordly body armour, better helmets, boots, gloves and shields, large bags of arrows.
 - Found a settlement in one of six wild sites; rebuild **Ravenhold**.
 - **Fiefs:** tax rates, eleven buildings with real effects, household officers (steward, master-at-arms, chaplain, physician, herald, castellan), revolts if you rule badly, petitioners from the estates.
-- **A kingdom of your own:** treasury and taxes, five policy sliders, six laws, estates of the realm, coronation, a royal court, offices and a monthly council, riots, lances, and lords raised from your Free Company captains.
+- **A kingdom of your own:** treasury and taxes, five policy sliders, six laws, estates of the realm, coronation, a royal court, offices and a monthly council that brings you your lords' feuds (judge them, or fight a trial by combat), riots, lances, and lords raised from your Free Company captains.
 - **Diplomacy:** trade pacts, defensive pacts, alliances, infamy, casus belli, envoys, dictating peace terms.
 
 ## 15. Faith, crime and law
@@ -222,14 +224,14 @@ Character creation runs in one flow: father, youth, adulthood, why you left, wha
 ## 17. Rewards
 
 - **62 unique items**, each won by one story: the Ferryman's Hook, Salt-Cured Steel, Jarl's Answer, Wolf-Tooth, the Hooded Cowl, the Khan's Lamellar, the Lantern-Bearer's Mail and many more. Made from Native gear, a notch above the original, never sold, with a line under the item naming the deed.
-- **25 captains' prizes** from the road, and twelve masterwork pieces from the master smith's forge.
+- **25 captains' prizes** from the road, and twelve masterwork pieces from the master smith's forge. Records lists every named item and prize: green when won, grey when still to win, red when its story ended another way.
 - **Seven legendary arms** from the great stories: Oathkeeper, Harald Sea-King's Axe, the Bow of the White Falcon, the Blade of the Lantern, Vargan's Sword, the Champion's Surcoat and the Black Hound.
 - Named followers, lasting favours from people, titles, rooms, services, and places that change.
 
 ## 18. Where to find things
 
 - **Camp > The Chronicle:** the hub for your house, company, court, careers and options.
-- **Reports** (map bar): character sheet, Chronicle of Deeds, statistics, the roads, realms, ledger, budget, troop trees.
+- **Reports** (map bar): character sheet, Chronicle of Deeds, statistics, the roads, realms, ledger, budget, troop trees (click a name to see the man in his gear, with his skills, armour and weapons), and a map of Calradia with four views: realms, road parties, trade, and troubles and faith.
 - **Notes:** the in-game Guide (Game Concepts), realm details (Factions), companions' and lords' notes (Troops), the mod's own places beside towns and castles (Locations, with "Show On Map"), and your stories in progress (Quests), each with its time left when it has a limit.
 - **In a battle:** F4 shows the order card. To give an order, choose who listens (1-9, or 0 for all), press the key of a page (F5 formations, F6 foot, F7 shot, F8 horse, F9 battle plans), then the key of the order. The in-game Guide has it under "Reimagined: Battle orders and keys".
 - **Options:** switch off omens, raiders, assassins, the rival, crises, tips, hostile wanderers and walk-in places; change difficulty.

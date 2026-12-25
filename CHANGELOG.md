@@ -2,6 +2,18 @@
 
 *Every public build, newest first. "New game required" means saves from the previous build will not work: start a new game after updating. Back to the [README](README.md), the [feature list](FEATURES.md) or the [testing guide](TESTING.md).*
 
+## Version 12.3 - players' requests
+
+**No new game needed.** Saves from version 12.0 and later keep working.
+
+- **New:** master smiths take commissions for the best gear of their realm, improve every piece you wear, finish named armour as a lord's piece, and mark a weapon as your house's heirloom.
+- **New:** your people keep their names. Those who join you in a story ride under their own name, one veteran can become a named retainer, and Wren can be named your heir.
+- **New:** as a ruler, your council brings you the feuds of your lords: judge them, or fight a trial by combat.
+- **New:** the map of Calradia has four views, the troop trees show each man in his gear, and Records lists the named arms and prizes. The Chronicle says whom you have not met and where to look.
+- **New:** an option lets the Horde, the Pale Fever and the world crises come early, about day 100.
+- **Changed:** the supply wagon opens from a town's marketplace and feeds the company when the packs are empty. Travellers on the road have new dealings a week after the last. Stories warn you before a choice that fails them, and say where a travelling lord is.
+- **Changed:** the saved games of a new game are much smaller, and the game says so when a save did not load completely.
+
 ## Version 12.2.5 - fixes from players' reports
 
 **No new game needed.** Saves from version 12.0 and later keep working.
