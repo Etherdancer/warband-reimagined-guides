@@ -2,6 +2,14 @@
 
 *Every public build, newest first. "New game required" means saves from the previous build will not work: start a new game after updating. Back to the [README](README.md), the [feature list](FEATURES.md) or the [testing guide](TESTING.md).*
 
+## Version 12.3.1 - a stronger Horde
+
+**No new game needed.** Saves from version 12.0 and later keep working.
+
+- **Changed:** the Black Khergit Horde comes in far greater strength. Its warbands grow with every village they burn, and in the first month those the lords break can gather again until you defeat one yourself.
+- **Fixed:** herds of deer, wild boar and wolves carry their own names on the map.
+- **Fixed:** an heir who went away on a companion's errand comes home.
+
 ## Version 12.3 - players' requests
 
 **No new game needed.** Saves from version 12.0 and later keep working.

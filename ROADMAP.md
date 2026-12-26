@@ -4,7 +4,7 @@
 
 > **Looking for the route through the game or the battle orders?** That page is now the [Player guide](PLAYER_GUIDE.md). The battle orders are in its section 11.
 
-**Last updated:** 26 December 2026, for version 12.3.
+**Last updated:** 26 December 2026, for version 12.3.1.
 
 ## At a glance
 
@@ -13,7 +13,7 @@
 | **Main focus now** | Fixing bugs, if any exist |
 | **Open to** | Suggestions from players |
 | **Looking for** | Sources of inspiration |
-| **Current version** | 12.3 (see the [changelog](CHANGELOG.md)) |
+| **Current version** | 12.3.1 (see the [changelog](CHANGELOG.md)) |
 
 ## Main focus: fixing bugs
 
